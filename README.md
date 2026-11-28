@@ -1,16 +1,34 @@
-## Hi there 👋
+# Gonçalo Gomes
 
-<!--
-**GGomes06/GGomes06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Operations & Analytics Leader | Product Builder | Writer**
 
-Here are some ideas to get you started:
+I learn by building. I turn complex operational challenges into practical processes, tools and software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+- Leading Workforce Management, Data & Reporting at Scalable Capital.
+- Built WFM departments from scratch at Scalable Capital and Vivid Money.
+- Currently completing an MBA in Artificial Intelligence.
+- Building independent software products using AI-assisted development.
+
+## Selected projects
+
+### Turnella
+A workforce planning and operations platform covering forecasting, scheduling, capacity planning, budgeting and operational analytics.
+
+### [Aprende Português](https://aprendeportugues.win/)
+A free educational platform designed to make learning European Portuguese more accessible.
+
+## Areas of expertise
+
+- Workforce Management & Operations
+- Data Analytics & Reporting
+- Artificial Intelligence & Automation
+- Software Product Development
+- SQL, Python, Supabase and Vercel
+
+## Connect with me
+
+[LinkedIn](https://www.linkedin.com/in/gongomes/)
+
+Based in Berlin, Germany.
